@@ -35,9 +35,3 @@
 <p align="center">
   <img src="./assets/stack-marquee.svg" alt="Scrolling tech stack: GitHub Actions, Jenkins, GitHub, Terraform, Ansible, Docker, Kubernetes, AWS, Prometheus, Grafana, Python, Bash, Linux, Ubuntu, Red Hat, Git" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kh-abdelmoaty&label=profile%20views&color=30363d&style=flat-square&labelColor=0d1117" alt="Profile views" />
-  <br/>
-  <sub><code>exit 0</code> · thanks for stopping by · icons by <a href="https://simpleicons.org">Simple Icons</a> &amp; <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
-</p>
