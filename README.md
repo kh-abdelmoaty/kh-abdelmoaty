@@ -20,7 +20,11 @@
   <img src="./assets/skills.svg" alt="Skills: GitHub Actions, Jenkins, Terraform, Ansible, Docker, Kubernetes, AWS, Prometheus, Grafana, Python, Bash, Linux, Git" width="100%" />
 </p>
 
-### 📈 Contributions
+### 📈 Activity
+
+<p align="center">
+  <img src="./assets/activity.svg" alt="Activity panel that rotates through a monthly contribution graph, a 3D contribution calendar and yearly stats; updated daily" width="100%" />
+</p>
 
 <p align="center">
   <picture>
